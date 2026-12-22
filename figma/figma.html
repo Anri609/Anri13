@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexcent</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, Arial, sans-serif; color: #717171; line-height: 1.5; background: #fff; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    img { max-width: 100%; height: auto; }
+
+    .wrap { width: min(1152px, 92%); margin: 0 auto; }
+    .gray { background: #F5F7FA; }
+    .center { text-align: center; }
+    section { padding-top: 40px; padding-bottom: 40px; }
+
+    h1, h2, h3, b, .logo, footer strong { color: #4D4D4D; }
+    h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.2; font-weight: 600; }
+    h2 { font-size: clamp(26px, 4vw, 36px); line-height: 1.25; margin-bottom: 12px; }
+    h1 span, h2 span { display: block; color: #4CAF4F; }
+    h3 { font-size: 20px; line-height: 1.4; }
+    p { margin-bottom: 20px; }
+
+    .btn { display: inline-block; background: #4CAF4F; color: #fff; padding: 10px 24px; border-radius: 4px; }
+    .btn:hover { background: #388E3B; }
+    .more { color: #4CAF4F; font-weight: 600; }
+
+    .navbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; }
+    .logo { font-size: 22px; font-weight: 700; }
+    .navbar nav { display: flex; flex-wrap: wrap; gap: 40px; color: #18191F; }
+
+    .split { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 48px; }
+    .split > div, .split > blockquote, .split > .stats { flex: 1 1 320px; }
+    .split > img { flex: 0 1 400px; }
+    .hero { padding: 80px 0; }
+
+    .clients { display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 40px; color: #263238; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px; margin-top: 16px; }
+    .card { padding: 24px 32px; border-radius: 8px; box-shadow: 0 2px 4px rgba(171, 190, 209, .4); }
+    .icon { font-size: 40px; }
+
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .stats b { display: block; font-size: 28px; }
+
+    blockquote cite { display: block; color: #4CAF4F; font-weight: 600; font-style: normal; }
+
+    .post img { display: block; width: 100%; border-radius: 8px; }
+    .post div { position: relative; width: 88%; margin: -80px auto 0; padding: 20px; background: #F5F7FA; border-radius: 8px; box-shadow: 0 8px 16px rgba(171, 190, 209, .4); min-height: 170px; }
+    .post h3 { margin-bottom: 16px; }
+
+    .cta { padding: 48px 4%; }
+    .big { font-size: clamp(32px, 6vw, 64px); margin-bottom: 32px; }
+
+    footer { background: #263238; color: #F5F7FA; padding: 48px 0; }
+    footer strong { color: #fff; font-size: 22px; }
+  </style>
+</head>
+<body>
+  <header class="navbar wrap">
+    <a class="logo" href="#">🌿 Nexcent</a>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#features">Features</a>
+      <a href="#community">Community</a>
+      <a href="#blog">Blog</a>
+      <a href="#">Pricing</a>
+    </nav>
+    <a class="btn" href="#">Register Now →</a>
+  </header>
+
+  <main>
+    <section class="hero gray">
+      <div class="wrap split">
+        <div>
+          <h1>Lessons and insights <span>from 8 years</span></h1>
+          <p>Where to grow your business as a photographer: site or social media?</p>
+          <a class="btn" href="#">Register</a>
+        </div>
+        <img src="illustration.png" alt="Hello!" width="400">
+      </div>
+    </section>
+
+    <section class="wrap center">
+      <h2>Our Clients</h2>
+      <p>We have been working with some Fortune 500+ clients</p>
+      <div>
+        <img src="Clients Logos.png" alt="illustration"
+      </div>
+    </section>
+
+    <section id="community" class="wrap center">
+      <h2>Manage your entire community<br>in a single system</h2>
+      <p>Who is Nexcent suitable for?</p>
+            <div class="cards">
+        <img src="easy.png" alt="Membership Organisations">
+        <img src="easy2.png" alt="National Associations">
+        <img src="easy3.png" alt="Clubs and Groups">
+      </div>
+    </section>
+    <section id="features" class="wrap split">
+      <img src="Screenshot 2026-12-22 104130.png" alt="Illustration">
+      <div>
+        <h2>The unseen of spending three years at Pixelgrade</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla.</p>
+        <a class="btn" href="#">Learn More</a>
+      </div>
+    </section>
+
+    <section class="gray">
+      <div class="wrap split">
+        <div>
+          <h2>Helping a local <span>business reinvent itself</span></h2>
+          <p>We reached here with our hard work and dedication</p>
+        </div>
+        <ul class="stats">
+          <li><b>2,245,341</b>Members</li>
+          <li><b>46,328</b>Clubs</li>
+          <li><b>828,867</b>Event Bookings</li>
+          <li><b>1,926,436</b>Payments</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap split">
+      <img src="Screenshot 2026-12-22 104452.png" alt="Illustration">
+      <div>
+        <h2>How to design your site footer like we did</h2>
+        <p>Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu.</p>
+        <a class="btn" href="#">Learn More</a>
+      </div>
+    </section>
+
+    <section class="gray">
+      <div class="wrap split quote">
+        <img src="tesla.png" alt="Tesla logo">
+        <blockquote>
+          <p>Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus.</p>
+          <cite>Tim Smith</cite>
+          <p>British Dragon Boat Racing Association</p>
+          <a class="more" href="#">Meet all customers →</a>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="blog" class="wrap center">
+      <h2>Caring is the new marketing</h2>
+      <p>The Nexcent blog is the best place to read about the latest membership insights, trends and more.</p>
+      <div class="cards">
+        <article class="post">
+          <img src="1.png" alt="Blog 1">
+          <div><h3>Creating Streamlined Safeguarding Processes with OneRen</h3><a class="more" href="#">Readmore →</a></div>
+        </article>
+        <article class="post">
+          <img src="2.png" alt="Blog 2">
+          <div><h3>What are your safeguarding responsibilities and how can you manage them?</h3><a class="more" href="#">Readmore →</a></div>
+        </article>
+        <article class="post">
+          <img src="3.png" alt="Blog 3">
+          <div><h3>Revamping the Membership Model with Triathlon Australia</h3><a class="more" href="#">Readmore →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gray center cta">
+      <h2 class="big">Pellentesque suscipit<br>fringilla libero eu.</h2>
+      <a class="btn" href="#">Get a Demo →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>🌿 Nexcent</strong>
+      <p>Copyright © 2026 Nexcent. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

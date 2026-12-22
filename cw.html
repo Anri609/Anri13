@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>კურსები</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-100">
+  <section class="max-w-6xl mx-auto p-6">
+    <div class="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-center">
+      <h2 class="text-2xl font-bold">პოპულარული კურსები</h2>
+      <a href="#" class="text-blue-600">ყველას ნახვა</a>
+    </div>
+
+    <!-- ბარათების კონტეინერი -->
+    <div class="flex flex-wrap gap-6">
+
+      <!-- რჩეული ბარათი (ბონუსი) -->
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-full flex flex-col lg:flex-row lg:gap-6 bg-white rounded-xl p-5">
+        <img src="html css.webp" alt="HTML და CSS კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4 lg:mb-0 lg:h-64 lg:w-1/2">
+        <div class="flex flex-col flex-1">
+          <h3 class="text-lg font-semibold">HTML და CSS</h3>
+          <p class="text-slate-600 mb-4">მოკლე აღწერა.</p>
+          <div class="mt-auto flex justify-between items-center">
+            <span class="font-bold">120 ₾</span>
+            <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col bg-white rounded-xl p-5">
+        <img src="js.webp" alt="JavaScript კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4">
+        <h3 class="text-lg font-semibold">JavaScript</h3>
+        <p class="text-slate-600 mb-4">გრძელი აღწერა: ცვლადები, ფუნქციები, მასივები, ობიექტები, DOM და სერვერთან მუშაობა პრაქტიკული პროექტებით.</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold">180 ₾</span>
+          <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+        </div>
+      </article>
+
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col bg-white rounded-xl p-5">
+        <img src="tailwind.webp" alt="Tailwind CSS კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4">
+        <h3 class="text-lg font-semibold">Tailwind CSS</h3>
+        <p class="text-slate-600 mb-4">utility კლასები და ადაპტური დიზაინი.</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold">100 ₾</span>
+          <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+        </div>
+      </article>
+
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col bg-white rounded-xl p-5">
+        <img src="react.png" alt="React კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4">
+        <h3 class="text-lg font-semibold">React</h3>
+        <p class="text-slate-600 mb-4">კომპონენტები, props, state და hooks. ბოლოს ააწყობ პატარა აპლიკაციას.</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold">220 ₾</span>
+          <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+        </div>
+      </article>
+
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col bg-white rounded-xl p-5">
+        <img src="gghub.png" alt="Git და GitHub კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4">
+        <h3 class="text-lg font-semibold">Git და GitHub</h3>
+        <p class="text-slate-600 mb-4">ვერსიების კონტროლი.</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold">80 ₾</span>
+          <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+        </div>
+      </article>
+
+      <article class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col bg-white rounded-xl p-5">
+        <img src="node.png" alt="Node.js კურსი" class="w-full h-40 object-cover bg-slate-300 rounded-lg mb-4">
+        <h3 class="text-lg font-semibold">Node.js</h3>
+        <p class="text-slate-600 mb-4">სერვერის შექმნა, მარშრუტები, API და მონაცემთა ბაზასთან კავშირი.</p>
+        <div class="mt-auto flex justify-between items-center">
+          <span class="font-bold">200 ₾</span>
+          <button class="bg-blue-600 text-white rounded px-4 py-2">ყიდვა</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</body>
+</html>

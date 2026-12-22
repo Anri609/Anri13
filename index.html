@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebStudio — ვებგვერდების შექმნა</title>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <a href="#hero"><strong>WebStudio</strong></a>
+    <nav aria-label="მთავარი მენიუ">
+      <ul>
+        <li><a href="#hero">მთავარი</a></li>
+        <li><a href="#partners">პარტნიორები</a></li>
+        <li><a href="#price">ფასები</a></li>
+        <li><a href="#team">გუნდი</a></li>
+        <li><a href="#media">მედია</a></li>
+        <li><a href="#contact">კონტაქტი</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="hero">
+      <h1>ვქმნით ვებგვერდებს თქვენი ბიზნესისთვის</h1>
+      <p>დიზაინიდან გაშვებამდე, ერთ გუნდთან.</p>
+      <a href="#contact">შეკვეთის გაგზავნა</a>
+    </section>
+
+    <!-- Partners -->
+    <section id="partners">
+      <h2>ჩვენი პარტნიორები</h2>
+      <ul>
+        <li>
+          <figure>
+            <img src="https://placehold.co/160x80?text=Alpha" alt="Alpha-ს ლოგო" width="160" height="80">
+            <figcaption>Alpha</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="https://placehold.co/160x80?text=Beta" alt="Beta-ს ლოგო" width="160" height="80">
+            <figcaption>Beta</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="https://placehold.co/160x80?text=Gamma" alt="Gamma-ს ლოგო" width="160" height="80">
+            <figcaption>Gamma</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Price -->
+    <section id="price">
+      <h2>ფასები</h2>
+      <table border="1">
+        <caption>მომსახურების პაკეტები</caption>
+        <thead>
+          <tr>
+            <th rowspan="2" scope="col">პაკეტი</th>
+            <th colspan="2" scope="colgroup">ფასი (₾)</th>
+            <th rowspan="2" scope="col">ვადა</th>
+          </tr>
+          <tr>
+            <th scope="col">შექმნა</th>
+            <th scope="col">მხარდაჭერა / თვე</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">საბაზისო</th>
+            <td>500</td>
+            <td>50</td>
+            <td>1 კვირა</td>
+          </tr>
+          <tr>
+            <th scope="row">სტანდარტული</th>
+            <td>1200</td>
+            <td>100</td>
+            <td>3 კვირა</td>
+          </tr>
+          <tr>
+            <th scope="row">პრემიუმი</th>
+            <td>2500</td>
+            <td>200</td>
+            <td>6 კვირა</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">ფასები საორიენტაციოა.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Team -->
+    <section id="team">
+      <h2>ჩვენი გუნდი</h2>
+      <article>
+        <img src="https://placehold.co/150x150?text=NB" alt="ნინო ბერიძის ფოტო" width="150" height="150">
+        <h3>ნინო ბერიძე</h3>
+        <p>დიზაინერი</p>
+      </article>
+      <article>
+        <img src="https://placehold.co/150x150?text=GK" alt="გიორგი კაპანაძის ფოტო" width="150" height="150">
+        <h3>გიორგი კაპანაძე</h3>
+        <p>დეველოპერი</p>
+      </article>
+      <article>
+        <img src="https://placehold.co/150x150?text=MD" alt="მარიამ დოლიძის ფოტო" width="150" height="150">
+        <h3>მარიამ დოლიძე</h3>
+        <p>პროექტის მენეჯერი</p>
+      </article>
+    </section>
+
+    <!-- Multimedia -->
+    <section id="media">
+      <h2>მედია</h2>
+
+      <h3>ვიდეო</h3>
+      <video controls width="480">
+        <source src="https://mdn.github.io/shared-assets/videos/flower.webm" type="video/webm">
+        <source src="https://mdn.github.io/shared-assets/videos/flower.mp4" type="video/mp4">
+        თქვენი ბრაუზერი ვიდეოს ვერ უკრავს.
+      </video>
+
+      <h3>აუდიო</h3>
+      <audio controls>
+        <source src="https://mdn.github.io/shared-assets/audio/t-rex-roar.mp3" type="audio/mpeg">
+        თქვენი ბრაუზერი აუდიოს ვერ უკრავს.
+      </audio>
+
+      <h3>ჩვენი მდებარეობა</h3>
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=44.78%2C41.69%2C44.82%2C41.72&amp;layer=mapnik"
+        title="თბილისის რუკა" width="480" height="300" loading="lazy"></iframe>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact">
+      <h2>დაგვიკავშირდით</h2>
+      <!-- action-ში მითითებულია სატესტო მისამართი -->
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>შეკვეთის ფორმა</legend>
+
+          <p>
+            <label for="name">სახელი:</label>
+            <input type="text" id="name" name="name" minlength="2" autocomplete="name" required>
+          </p>
+          <p>
+            <label for="email">ელფოსტა:</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+          </p>
+          <p>
+            <label for="phone">ტელეფონი:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{9}" placeholder="5XXXXXXXX">
+          </p>
+          <p>
+            <label for="package">პაკეტი:</label>
+            <select id="package" name="package" required>
+              <option value="">აირჩიეთ</option>
+              <option value="basic">საბაზისო</option>
+              <option value="standard">სტანდარტული</option>
+              <option value="premium">პრემიუმი</option>
+            </select>
+          </p>
+          <p>
+            <label for="message">შეტყობინება:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" maxlength="500"></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">ვეთანხმები მონაცემების დამუშავებას</label>
+          </p>
+
+          <button type="submit">გაგზავნა</button>
+          <button type="reset">გასუფთავება</button>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <address>
+      თბილისი · <a href="mailto:info@example.com">info@example.com</a>
+    </address>
+    <p><small>&copy; 2026 WebStudio</small></p>
+  </footer>
+
+</body>
+</html>
